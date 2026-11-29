@@ -1,0 +1,37 @@
+{
+  "name": "MVZ Zahnzentrum Kudamm GmbH",
+  "category": "Zahnarzt",
+  "address": "Kurfürstendamm 33, 10719 Berlin",
+  "phone": "030 81455310",
+  "website": "https://www.dental21-kudamm.de/?utm_medium=directory&utm_source=google&utm_campaign=bookings_directory_google",
+  "rating": 4.8,
+  "reviewsCount": 1054,
+  "mapsUrl": "https://www.google.com/maps/place/MVZ+Zahnzentrum+Kudamm+GmbH/data=!4m7!3m6!1s0x47a851c7c9ea6ba5:0xf05cac2a021273af!8m2!3d52.502979!4d13.324368!16s%2Fg%2F11rfrx04tg!19sChIJpWvqycdRqEcRr3MSAiqsXPA?authuser=0&hl=de&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+  "featureId": "0x47a851c7c9ea6ba5:0xf05cac2a021273af",
+  "placeId": "ChIJpWvqycdRqEcRr3MSAiqsXPA",
+  "searchTerm": "Zahnarzt in Berlin",
+  "contactFound": true,
+  "_contact": {
+    "website": "https://www.dental21-kudamm.de/?utm_medium=directory&utm_source=google&utm_campaign=bookings_directory_google",
+    "emails": [
+      "info@dental21-kudamm.de",
+      "datenschutz@dental21.de",
+      "medizinproduktesicherheit@patient21.com"
+    ],
+    "phones": [
+      "+493081455310",
+      "03081455310",
+      "3310719",
+      "030322923111"
+    ],
+    "socialLinks": [
+      "https://www.facebook.com/dental21.de",
+      "https://www.instagram.com/dental21_de",
+      "https://de.linkedin.com/company/dental21"
+    ],
+    "pagesFetched": [
+      "https://www.dental21-kudamm.de/?utm_medium=directory&utm_source=google&utm_campaign=bookings_directory_google",
+      "https://www.dental21-kudamm.de/impressum"
+    ]
+  }
+}
