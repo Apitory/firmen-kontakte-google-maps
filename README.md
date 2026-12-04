@@ -151,7 +151,7 @@ From the pre-publish test run (`Zahnarzt in Berlin`, 15-place cap): **14 busines
 
 ## Support
 
-Questions, trade-pack requests, or a field that came back empty? Contact: **apitoryhq@gmail.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
+Questions, trade-pack requests, or a field that came back empty? Contact: **support@apitory.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
 
 ---
 
